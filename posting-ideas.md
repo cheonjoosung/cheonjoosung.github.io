@@ -222,14 +222,14 @@
 
 ### Firebase / 서드파티 (8개)
 
-- [ ] 68. Firebase Crashlytics 연동 및 이슈 추적
-- [ ] 69. Firebase Analytics 이벤트 설계
-- [ ] 70. Firebase Remote Config — A/B 테스트
-- [ ] 71. FCM 푸시 알림 구현 — Token 관리, 페이로드 처리
-- [ ] 72. Firebase App Distribution — 테스트 배포 자동화
-- [ ] 73. ML Kit — 텍스트 인식 (OCR) 기초
-- [ ] 74. Google Maps SDK 연동 — 마커, 경로, 커스텀
-- [ ] 75. Fused Location Provider — 정확한 위치 수집
+- [x] 68. Firebase Crashlytics 연동 및 이슈 추적
+- [x] 69. Firebase Analytics 이벤트 설계
+- [x] 70. Firebase Remote Config — A/B 테스트
+- [x] 71. FCM 푸시 알림 구현 — Token 관리, 페이로드 처리
+- [x] 72. Firebase App Distribution — 테스트 배포 자동화
+- [x] 73. ML Kit — 텍스트 인식 (OCR) 기초
+- [x] 74. Google Maps SDK 연동 — 마커, 경로, 커스텀
+- [x] 75. Fused Location Provider — 정확한 위치 수집
 
 ### 보안 / 성능 (8개)
 
