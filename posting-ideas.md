@@ -233,14 +233,14 @@
 
 ### 보안 / 성능 (8개)
 
-- [ ] 76. EncryptedSharedPreferences — 민감 데이터 암호화
-- [ ] 77. Network Security Config — 인증서 고정, 클리어텍스트 차단
-- [ ] 78. Android Security — Root 감지 및 무결성 검증
-- [ ] 79. Android Baseline Profiles — 앱 시작 속도 최적화
-- [ ] 80. LeakCanary — 메모리 누수 탐지와 수정
-- [ ] 81. Android Profiler 사용법 — CPU, Memory, Network
-- [ ] 82. APK 크기 줄이기 — R8, 리소스 최적화, App Bundle
-- [ ] 83. 다크 모드 대응 — Night Mode, color selector
+- [x] 76. EncryptedSharedPreferences — 민감 데이터 암호화
+- [x] 77. Network Security Config — 인증서 고정, 클리어텍스트 차단
+- [x] 78. Android Security — Root 감지 및 무결성 검증
+- [x] 79. Android Baseline Profiles — 앱 시작 속도 최적화
+- [x] 80. LeakCanary — 메모리 누수 탐지와 수정
+- [x] 81. Android Profiler 사용법 — CPU, Memory, Network
+- [x] 82. APK 크기 줄이기 — R8, 리소스 최적화, App Bundle
+- [x] 83. 다크 모드 대응 — Night Mode, color selector
 
 ### 빌드 / 배포 / 테스트 (9개)
 
