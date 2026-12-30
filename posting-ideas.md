@@ -244,15 +244,15 @@
 
 ### 빌드 / 배포 / 테스트 (9개)
 
-- [ ] 84. Build Variant — productFlavor로 환경 분리
-- [ ] 85. buildConfig 필드 활용 — API 키, 환경별 설정
-- [ ] 86. ProGuard / R8 난독화 규칙 작성
-- [ ] 87. Android 앱 서명 — keystore 관리 및 자동화
-- [ ] 88. Android Testing — Espresso UI 테스트
-- [ ] 89. Android Testing — Robolectric 기초
-- [ ] 90. Android Testing — MockK + ViewModel 단위 테스트
-- [ ] 91. CI/CD — GitHub Actions로 APK 자동 빌드/배포
-- [ ] 92. Modular Architecture — 기능별 모듈 분리 전략
+- [x] 84. Build Variant — productFlavor로 환경 분리
+- [x] 85. buildConfig 필드 활용 — API 키, 환경별 설정
+- [x] 86. ProGuard / R8 난독화 규칙 작성
+- [x] 87. Android 앱 서명 — keystore 관리 및 자동화
+- [x] 88. Android Testing — Espresso UI 테스트
+- [x] 89. Android Testing — Robolectric 기초
+- [x] 90. Android Testing — MockK + ViewModel 단위 테스트
+- [x] 91. CI/CD — GitHub Actions로 APK 자동 빌드/배포
+- [x] 92. Modular Architecture — 기능별 모듈 분리 전략
 
 ### 기타 실전 (8개)
 
